@@ -1,0 +1,844 @@
+# Copyright (C) 2026 An Tran Digital
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: FestivaAT 1.5.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/festivaat\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-03T00:00:00+00:00\n"
+"X-Domain: festivaat\n"
+"PO-Revision-Date: 2026-12-03 00:00+0700\n"
+"Last-Translator: An Tran Digital\n"
+"Language-Team: Vietnamese\n"
+"Language: vi\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. Plugin Name of the plugin
+#: festivaat.php
+msgid "FestivaAT – Festive & Weather Effects"
+msgstr "FestivaAT – Festive & Weather Effects"
+
+#. Description of the plugin
+#: festivaat.php
+msgid "Lightweight seasonal effects for any website: falling snow, apricot & peach blossoms, autumn leaves, coins and lucky money, plus Christmas and Lunar New Year (Tết) decorations. Every effect and every position can be switched on or off independently."
+msgstr "Hiệu ứng theo mùa nhẹ nhàng cho mọi website: tuyết rơi, hoa mai đào, lá thu, đồng xu và lì xì, cùng ảnh trang trí Giáng sinh và Tết Nguyên Đán. Mỗi hiệu ứng, mỗi vị trí đều bật/tắt riêng."
+
+#. Author of the plugin
+#: festivaat.php
+msgid "An Tran Digital"
+msgstr "An Tran Digital"
+
+#. Author URI of the plugin
+#: festivaat.php
+msgid "https://antrandigital.com/"
+msgstr "https://antrandigital.com/"
+
+#: festivaat.php:77
+msgid "Classic pine garland"
+msgstr "Dây thông cổ điển"
+
+#: festivaat.php:78
+msgid "Twinkling string lights"
+msgstr "Dây đèn nhấp nháy"
+
+#: festivaat.php:79
+msgid "Pine wreath"
+msgstr "Vòng lá thông"
+
+#: festivaat.php:80
+msgid "Golden bells & bow"
+msgstr "Chuông vàng & nơ"
+
+#: festivaat.php:81
+msgid "Apricot blossom branch (Tết)"
+msgstr "Cành mai (Tết)"
+
+#: festivaat.php:82
+msgid "Peach blossom branch (Tết)"
+msgstr "Cành đào (Tết)"
+
+#: festivaat.php:83
+msgid "Red lanterns"
+msgstr "Đèn lồng đỏ"
+
+#: festivaat.php:86
+msgid "Classic snowy pine tree"
+msgstr "Cây thông tuyết cổ điển"
+
+#: festivaat.php:87
+msgid "Snowman"
+msgstr "Người tuyết"
+
+#: festivaat.php:88
+msgid "Christmas tree"
+msgstr "Cây thông Noel"
+
+#: festivaat.php:89
+msgid "Gift boxes"
+msgstr "Hộp quà"
+
+#: festivaat.php:90
+msgid "Lucky envelopes & apricot blossoms"
+msgstr "Bao lì xì & mai"
+
+#: festivaat.php:93
+msgid "Classic snowy hills"
+msgstr "Đồi tuyết cổ điển"
+
+#: festivaat.php:94
+msgid "Soft snow layer"
+msgstr "Lớp tuyết mềm"
+
+#: festivaat.php:95
+msgid "String lights strip"
+msgstr "Dải đèn nháy"
+
+#: festivaat.php:96
+msgid "Pine garland & baubles"
+msgstr "Dải lá thông & quả châu"
+
+#: festivaat.php:97
+msgid "Apricot & peach blossom strip (Tết)"
+msgstr "Dải hoa mai đào (Tết)"
+
+#: festivaat.php:358
+msgid "(classic)"
+msgstr "(cổ điển)"
+
+#: festivaat.php:359
+msgid "(snowflake)"
+msgstr "(bông tuyết)"
+
+#: festivaat.php:360
+msgid "(thin snowflake)"
+msgstr "(bông tuyết mảnh)"
+
+#: festivaat.php:361
+msgid "(dot)"
+msgstr "(chấm tròn)"
+
+#: festivaat.php:553
+msgid "Turn effects off"
+msgstr "Tắt hiệu ứng"
+
+#: festivaat.php:554
+msgid "Turn effects on"
+msgstr "Bật hiệu ứng"
+
+#: festivaat.php:582
+msgid "Effects check — FestivaAT"
+msgstr "Kiểm tra hiệu ứng — FestivaAT"
+
+#: festivaat.php:583
+msgid "none"
+msgstr "không có"
+
+#: festivaat.php:584
+msgid "(hidden)"
+msgstr "(đã ẩn)"
+
+#: festivaat.php:585
+msgid "— full-screen canvas"
+msgstr "— canvas phủ màn hình"
+
+#: festivaat.php:586
+msgid "hand-pasted <script>:"
+msgstr "đoạn <script> dán tay:"
+
+#: festivaat.php:587
+msgid "unknown (old version)"
+msgstr "không rõ (bản cũ)"
+
+#: festivaat.php:588
+msgid "not running"
+msgstr "chưa chạy"
+
+#. translators:1: JS file version, 2: version found in the page HTML
+#: festivaat.php:590
+#, php-format
+msgid "⚠ The JS file (%1$s) differs from the version in the HTML (%2$s) → the page or the JS is cached. Please clear the cache."
+msgstr "⚠ File JS (%1$s) khác bản trong HTML (%2$s) → trang hoặc JS đang bị cache. Hãy xoá cache."
+
+#. translators:%s: date and time the settings were saved
+#: festivaat.php:592
+#, php-format
+msgid "⚠ The settings IN THIS PAGE include Snow (saved at %s). If you picked another effect and saved AFTER this time → the page is cached (cache plugin / hosting / Cloudflare). Please clear the cache."
+msgstr "⚠ Cấu hình TRONG TRANG NÀY có Tuyết (lưu lúc %s). Nếu bạn đã chọn hiệu ứng khác và lưu SAU giờ này → trang đang bị cache (plugin cache / hosting / Cloudflare). Hãy xoá cache."
+
+#. translators:%s: date and time the settings were saved
+#: festivaat.php:593
+msgid "⚠ This plugin does NOT draw snow on this page. The extra effect comes from another source (listed below) — disable that plugin/snippet, or turn on “Hide duplicate effects”."
+msgstr "⚠ Plugin này KHÔNG vẽ tuyết ở trang này. Hiệu ứng thừa đến từ nguồn khác (danh sách dưới) — tắt plugin/đoạn code đó, hoặc bật “Ẩn hiệu ứng trùng lặp”."
+
+#: festivaat.php:594
+msgid "✔ This plugin does not draw snow on this page and no other effect was found."
+msgstr "✔ Plugin này không vẽ tuyết ở trang này và không phát hiện hiệu ứng nào khác."
+
+#: festivaat.php:595
+msgid "Plugin version (HTML / JS)"
+msgstr "Bản plugin (HTML / JS)"
+
+#: festivaat.php:596
+msgid "Settings saved at"
+msgstr "Cấu hình lưu lúc"
+
+#: festivaat.php:597
+msgid "Effects in settings"
+msgstr "Hiệu ứng trong cấu hình"
+
+#: festivaat.php:598
+msgid "Actually running"
+msgstr "Đang chạy thực tế"
+
+#: festivaat.php:599
+msgid "OTHER effects on page"
+msgstr "Hiệu ứng KHÁC trên trang"
+
+#: festivaat.php:600
+msgid "snow"
+msgstr "tuyết"
+
+#: festivaat.php:601
+msgid "realistic"
+msgstr "chân thực"
+
+#: festivaat.php:602
+msgid "classic"
+msgstr "cổ điển"
+
+#: festivaat.php:603
+msgid "Close"
+msgstr "Đóng"
+
+#: festivaat.php:628
+msgid "Snow"
+msgstr "Tuyết"
+
+#: festivaat.php:629
+msgid "Apricot & peach blossoms"
+msgstr "Hoa mai đào"
+
+#: festivaat.php:630
+msgid "Autumn leaves"
+msgstr "Lá thu"
+
+#: festivaat.php:631
+msgid "Money, coins, lucky envelopes"
+msgstr "Tiền, xu, lì xì"
+
+#. translators:%s: effect names
+#: festivaat.php:648
+#, php-format
+msgid "Effects: %s"
+msgstr "Hiệu ứng: %s"
+
+#. translators:%s: effect names
+#: festivaat.php:649
+msgid "Falling effects: off"
+msgstr "Hiệu ứng rơi: tắt"
+
+#. translators:%s: cache plugin names
+#: festivaat.php:725
+#, php-format
+msgid "Page cache cleared automatically for: %s — visitors will see the new effects right away."
+msgstr "Đã tự xoá cache trang của: %s — khách sẽ thấy hiệu ứng mới ngay."
+
+#. translators:%s: cache plugin names
+#: festivaat.php:726
+msgid "If your site uses a server/CDN cache (Cloudflare, hosting cache…), clear it so visitors see the new settings."
+msgstr "Nếu website dùng cache máy chủ/CDN (Cloudflare, cache hosting…), hãy xoá cache để khách thấy cấu hình mới."
+
+#: includes/class-atdse-admin.php:37 includes/class-atdse-admin.php:38 includes/class-atdse-admin.php:292
+msgid "FestivaAT"
+msgstr "FestivaAT"
+
+#: includes/class-atdse-admin.php:47
+msgid "Settings"
+msgstr "Cài đặt"
+
+#: includes/class-atdse-admin.php:54
+msgid "Donate via PayPal"
+msgstr "Ủng hộ qua PayPal"
+
+#: includes/class-atdse-admin.php:55 includes/class-atdse-admin.php:584
+msgid "Buy me a coffee"
+msgstr "Mời tôi một ly cà phê"
+
+#: includes/class-atdse-admin.php:56 includes/class-atdse-admin.php:588
+msgid "Donate via MoMo"
+msgstr "Ủng hộ qua MoMo"
+
+#: includes/class-atdse-admin.php:73
+msgid "Choose a decoration image"
+msgstr "Chọn ảnh trang trí"
+
+#: includes/class-atdse-admin.php:74
+msgid "Use this image"
+msgstr "Dùng ảnh này"
+
+#: includes/class-atdse-admin.php:75
+msgid "Theme preset applied. Remember to click “Save Changes”."
+msgstr "Đã áp dụng bộ chủ đề. Nhớ bấm “Lưu thay đổi”."
+
+#: includes/class-atdse-admin.php:77
+msgid "Off"
+msgstr "Tắt"
+
+#: includes/class-atdse-admin.php:78
+msgid "On"
+msgstr "Bật"
+
+#. translators:%s: effect names, e.g. "Snow + Autumn leaves"
+#: includes/class-atdse-admin.php:81
+#, php-format
+msgid "Active: %s"
+msgstr "Đang bật: %s"
+
+#. translators:%s: effect names, e.g. "Snow + Autumn leaves"
+#: includes/class-atdse-admin.php:82
+msgid "Falling effects: OFF (decorations only)"
+msgstr "Hiệu ứng rơi: TẮT (chỉ hiện ảnh trang trí)"
+
+#. translators:1: effects summary, 2: number of active decoration positions
+#: includes/class-atdse-admin.php:84
+#, php-format
+msgid "Will save → %1$s · Decorations: %2$s/5 positions on."
+msgstr "Sẽ lưu → %1$s · Ảnh trang trí: %2$s/5 vị trí đang bật."
+
+#: includes/class-atdse-admin.php:102
+msgid "Yes"
+msgstr "Có"
+
+#: includes/class-atdse-admin.php:104
+msgid "No"
+msgstr "Không"
+
+#. translators:%d: month number
+#: includes/class-atdse-admin.php:129
+#, php-format
+msgid "Month %d"
+msgstr "Tháng %d"
+
+#: includes/class-atdse-admin.php:138
+msgid "🎄 Classic Christmas"
+msgstr "🎄 Giáng sinh cổ điển"
+
+#: includes/class-atdse-admin.php:142
+msgid "✨ Sparkling Christmas"
+msgstr "✨ Giáng sinh lung linh"
+
+#: includes/class-atdse-admin.php:146
+msgid "🔔 Cozy Christmas"
+msgstr "🔔 Giáng sinh ấm áp"
+
+#: includes/class-atdse-admin.php:150
+msgid "🧧 Lunar New Year (Tết)"
+msgstr "🧧 Tết Nguyên Đán"
+
+#: includes/class-atdse-admin.php:154
+msgid "🍂 Autumn"
+msgstr "🍂 Mùa thu"
+
+#: includes/class-atdse-admin.php:158
+msgid "💰 Fortune / Grand opening"
+msgstr "💰 Thần tài / Khai trương"
+
+#: includes/class-atdse-admin.php:162
+msgid "✕ Remove all decorations"
+msgstr "✕ Bỏ hết ảnh trang trí"
+
+#: includes/class-atdse-admin.php:170
+msgid "Top left corner"
+msgstr "Góc trên bên trái"
+
+#: includes/class-atdse-admin.php:171
+msgid "Top right corner"
+msgstr "Góc trên bên phải"
+
+#: includes/class-atdse-admin.php:172 includes/class-atdse-admin.php:502
+msgid "Bottom left corner"
+msgstr "Góc dưới bên trái"
+
+#: includes/class-atdse-admin.php:173 includes/class-atdse-admin.php:503
+msgid "Bottom right corner"
+msgstr "Góc dưới bên phải"
+
+#: includes/class-atdse-admin.php:174
+msgid "Footer banner (full screen width)"
+msgstr "Banner chân trang (chạy ngang màn hình)"
+
+#: includes/class-atdse-admin.php:191
+msgid "None"
+msgstr "Không dùng"
+
+#: includes/class-atdse-admin.php:207
+msgid "Your image"
+msgstr "Ảnh của bạn"
+
+#: includes/class-atdse-admin.php:213
+msgid "Choose from Media Library"
+msgstr "Chọn từ Thư viện"
+
+#: includes/class-atdse-admin.php:214
+msgid "Use a PNG/WebP/SVG with a transparent background, under 100KB."
+msgstr "Nên dùng PNG/WebP/SVG nền trong suốt, dưới 100KB."
+
+#: includes/class-atdse-admin.php:218
+msgid "Size & position"
+msgstr "Kích thước & vị trí"
+
+#: includes/class-atdse-admin.php:221
+msgid "Height"
+msgstr "Chiều cao"
+
+#: includes/class-atdse-admin.php:222
+msgid "Move up/down"
+msgstr "Dịch lên/xuống"
+
+#: includes/class-atdse-admin.php:223
+msgid "Display mode"
+msgstr "Kiểu hiển thị"
+
+#: includes/class-atdse-admin.php:225
+msgid "Repeat horizontally"
+msgstr "Lặp lại theo chiều ngang"
+
+#: includes/class-atdse-admin.php:226
+msgid "Stretch to full width"
+msgstr "Kéo giãn hết bề ngang"
+
+#: includes/class-atdse-admin.php:230
+msgid "Width"
+msgstr "Rộng"
+
+#: includes/class-atdse-admin.php:231
+msgid "Offset from right"
+msgstr "Cách lề phải"
+
+#: includes/class-atdse-admin.php:231
+msgid "Offset from left"
+msgstr "Cách lề trái"
+
+#: includes/class-atdse-admin.php:232
+msgid "Offset from top"
+msgstr "Cách mép trên"
+
+#: includes/class-atdse-admin.php:232
+msgid "Offset from bottom"
+msgstr "Cách mép dưới"
+
+#: includes/class-atdse-admin.php:233
+msgid "Flip horizontally"
+msgstr "Lật ngang"
+
+#: includes/class-atdse-admin.php:236
+msgid "Show on"
+msgstr "Hiển thị trên"
+
+#: includes/class-atdse-admin.php:238
+msgid "Desktop only (≥ 992px)"
+msgstr "Chỉ máy tính (≥ 992px)"
+
+#: includes/class-atdse-admin.php:239
+#, php-format
+msgid "All devices (60% size on phones)"
+msgstr "Mọi thiết bị (điện thoại thu nhỏ 60%)"
+
+#: includes/class-atdse-admin.php:243
+msgid "Size 0 = use the image default size."
+msgstr "Kích thước 0 = dùng kích thước chuẩn của ảnh."
+
+#: includes/class-atdse-admin.php:253
+msgid "The previous “Snow Falling” plugin is still active. FestivaAT replaces it and already reuses its settings — please deactivate and delete “Snow Falling”."
+msgstr "Plugin “Snow Falling” bản trước vẫn đang bật. FestivaAT thay thế nó và đã dùng lại cấu hình cũ — hãy vô hiệu hoá và xoá “Snow Falling”."
+
+#. translators:%s: plugin file
+#: includes/class-atdse-admin.php:264
+#, php-format
+msgid "An OLD snow plugin (1.0.x) is still active: %s — it always shows snow and cannot be turned off. Please deactivate and delete it."
+msgstr "Plugin tuyết BẢN CŨ (1.0.x) vẫn đang bật: %s — bản cũ luôn rơi tuyết, không tắt được. Hãy vô hiệu hoá và xoá nó."
+
+#. translators:%s: plugin file
+#: includes/class-atdse-admin.php:272
+#, php-format
+msgid "Another effects plugin is active: %s"
+msgstr "Plugin hiệu ứng khác đang bật: %s"
+
+#. translators:%s: author name with link
+#: includes/class-atdse-admin.php:299
+#, php-format
+msgid "by %s"
+msgstr "phát triển bởi %s"
+
+#: includes/class-atdse-admin.php:303
+msgid "Support this plugin"
+msgstr "Ủng hộ plugin"
+
+#: includes/class-atdse-admin.php:312
+msgid "Preview on website ↗"
+msgstr "Xem trước trên website ↗"
+
+#: includes/class-atdse-admin.php:313
+msgid "Check home page (#snow-debug) ↗"
+msgstr "Kiểm tra trang chủ (#snow-debug) ↗"
+
+#: includes/class-atdse-admin.php:314
+msgid "Save before previewing. Open “Check” in a private window to see exactly what visitors see (with cache)."
+msgstr "Lưu trước khi xem. Nên mở “Kiểm tra” trong cửa sổ ẩn danh để thấy đúng như khách (có cache)."
+
+#. translators:%s: date time
+#: includes/class-atdse-admin.php:320
+#, php-format
+msgid "Last saved: %s. The check panel on your site must show this exact time — if it shows an older time, the page is cached."
+msgstr "Lần lưu gần nhất: %s. Bảng kiểm tra ngoài website phải hiện đúng giờ này — nếu giờ cũ hơn, trang đang bị cache."
+
+#: includes/class-atdse-admin.php:326
+msgid "Quick theme presets"
+msgstr "Bộ chủ đề nhanh"
+
+#: includes/class-atdse-admin.php:327
+msgid "Click a preset to pre-fill every position, then fine-tune each position as you like."
+msgstr "Bấm một bộ để điền sẵn lựa chọn cho tất cả vị trí, sau đó vẫn chỉnh từng vị trí như ý."
+
+#: includes/class-atdse-admin.php:340
+msgid "1. Falling effects"
+msgstr "1. Hiệu ứng rơi"
+
+#: includes/class-atdse-admin.php:343
+msgid "Effects"
+msgstr "Hiệu ứng"
+
+#: includes/class-atdse-admin.php:343
+msgid "Pick one or more"
+msgstr "Chọn một hoặc nhiều"
+
+#: includes/class-atdse-admin.php:347
+msgid "Combine several effects at once"
+msgstr "Kết hợp nhiều hiệu ứng cùng lúc"
+
+#: includes/class-atdse-admin.php:349
+msgid "(off: only the effect you click will run)"
+msgstr "(tắt: bấm hiệu ứng nào chỉ chạy đúng hiệu ứng đó)"
+
+#: includes/class-atdse-admin.php:353
+msgid "Falling snow"
+msgstr "Tuyết rơi"
+
+#: includes/class-atdse-admin.php:354
+msgid "Falling blossoms"
+msgstr "Hoa mai, đào rơi"
+
+#: includes/class-atdse-admin.php:355
+msgid "Falling autumn leaves"
+msgstr "Lá thu rơi"
+
+#: includes/class-atdse-admin.php:356
+msgid "Coins, money, lucky envelopes"
+msgstr "Đồng xu, tiền, lì xì"
+
+#: includes/class-atdse-admin.php:367
+msgid "Click the selected effect again to turn falling effects off completely (decorations only). When combining, the total amount is split evenly between effects."
+msgstr "Bấm lại hiệu ứng đang chọn để tắt hẳn hiệu ứng rơi (chỉ giữ ảnh trang trí). Khi kết hợp, tổng số lượng chia đều cho các hiệu ứng."
+
+#: includes/class-atdse-admin.php:371
+msgid "Snow style"
+msgstr "Kiểu tuyết"
+
+#: includes/class-atdse-admin.php:373
+msgid "Classic (characters)"
+msgstr "Cổ điển (ký tự)"
+
+#: includes/class-atdse-admin.php:374
+msgid "Realistic (soft flakes + crystals)"
+msgstr "Chân thực (hạt mềm + tinh thể)"
+
+#: includes/class-atdse-admin.php:378
+msgid "Snow color"
+msgstr "Màu tuyết"
+
+#: includes/class-atdse-admin.php:382
+msgid "Dark mode while snowing"
+msgstr "Chế độ tối khi tuyết rơi"
+
+#: includes/class-atdse-admin.php:385
+msgid "Off — keep the site as it is"
+msgstr "Tắt — giữ nguyên giao diện web"
+
+#: includes/class-atdse-admin.php:386
+msgid "Night overlay (recommended, safe with any theme)"
+msgstr "Phủ lớp màu đêm (khuyên dùng, an toàn với mọi theme)"
+
+#: includes/class-atdse-admin.php:387
+msgid "Switch the whole site to dark (invert colors)"
+msgstr "Chuyển cả web sang giao diện tối (đảo màu)"
+
+#: includes/class-atdse-admin.php:390
+msgid "Darkness"
+msgstr "Độ tối"
+
+#: includes/class-atdse-admin.php:391
+msgid "Color"
+msgstr "Màu"
+
+#: includes/class-atdse-admin.php:393
+msgid "Makes white snow stand out on light websites. Only applied while snow is actually falling: when visitors turn it off, the snow ends after “Falling duration”, or Snow is not selected → the site returns to normal. Sites that already have a dark background are skipped."
+msgstr "Giúp tuyết trắng nổi bật trên web nền sáng. Chỉ áp dụng khi tuyết đang thực sự rơi: khách bấm nút tắt, tuyết rơi hết theo “Thời gian rơi”, hoặc không chọn hiệu ứng Tuyết → web tự trở lại như cũ. Web vốn đã nền tối thì tự bỏ qua."
+
+#: includes/class-atdse-admin.php:394
+msgid "Invert: text, backgrounds and menus turn dark; images, videos and logos keep their original colors. Some background images set by theme CSS may get inverted — preview first."
+msgstr "Đảo màu: chữ, nền, menu chuyển tối; ảnh, video, logo được giữ màu gốc. Một số ảnh nền đặt bằng CSS của theme có thể bị đảo màu — hãy xem thử trước."
+
+#: includes/class-atdse-admin.php:398
+msgid "Character"
+msgstr "Ký tự"
+
+#: includes/class-atdse-admin.php:405
+msgid "Font size"
+msgstr "Cỡ chữ"
+
+#: includes/class-atdse-admin.php:409
+msgid "Blossom type"
+msgstr "Loại hoa"
+
+#: includes/class-atdse-admin.php:412
+msgid "Yellow apricot + pink peach"
+msgstr "Mai vàng + đào hồng"
+
+#: includes/class-atdse-admin.php:413
+msgid "Yellow apricot only"
+msgstr "Chỉ mai vàng"
+
+#: includes/class-atdse-admin.php:414
+msgid "Pink peach only"
+msgstr "Chỉ đào hồng"
+
+#: includes/class-atdse-admin.php:419
+msgid "Leaf type"
+msgstr "Loại lá"
+
+#: includes/class-atdse-admin.php:422
+msgid "Maple + oval leaves"
+msgstr "Lá phong + lá bầu dục"
+
+#: includes/class-atdse-admin.php:423
+msgid "Maple leaves only"
+msgstr "Chỉ lá phong"
+
+#: includes/class-atdse-admin.php:424
+msgid "Oval leaves only"
+msgstr "Chỉ lá bầu dục"
+
+#: includes/class-atdse-admin.php:429
+msgid "Money type"
+msgstr "Loại tiền"
+
+#: includes/class-atdse-admin.php:432
+msgid "Coins + banknotes"
+msgstr "Đồng xu + tiền giấy"
+
+#: includes/class-atdse-admin.php:433
+msgid "Gold coins only"
+msgstr "Chỉ đồng xu vàng"
+
+#: includes/class-atdse-admin.php:434
+msgid "Banknotes only"
+msgstr "Chỉ tiền giấy"
+
+#: includes/class-atdse-admin.php:435
+msgid "Lucky envelopes + coins (Tết)"
+msgstr "Bao lì xì + đồng xu (Tết)"
+
+#: includes/class-atdse-admin.php:440
+msgid "Amount"
+msgstr "Số lượng"
+
+#: includes/class-atdse-admin.php:442
+msgid "Desktop"
+msgstr "Máy tính"
+
+#: includes/class-atdse-admin.php:443
+msgid "Mobile"
+msgstr "Điện thoại"
+
+#: includes/class-atdse-admin.php:444
+#, php-format
+msgid "Total number of falling items on screen. Reduced by 40% on low-end devices. Suggested: snow 60–150 / 20–50; blossoms, leaves, money 30–60 / 15–25 (desktop / mobile)."
+msgstr "Tổng số vật thể rơi trên màn hình. Máy yếu tự giảm 40%. Gợi ý: tuyết 60–150 / 20–50; hoa, lá, tiền 30–60 / 15–25 (máy tính / điện thoại)."
+
+#: includes/class-atdse-admin.php:448
+msgid "Falling speed"
+msgstr "Tốc độ rơi"
+
+#: includes/class-atdse-admin.php:452
+msgid "Wind"
+msgstr "Gió"
+
+#: includes/class-atdse-admin.php:453
+msgid "Negative: blows left, positive: blows right, 0: gentle sway."
+msgstr "Âm: thổi sang trái, dương: sang phải, 0: lắc lư nhẹ."
+
+#: includes/class-atdse-admin.php:456
+msgid "Mouse interaction"
+msgstr "Tương tác chuột"
+
+#: includes/class-atdse-admin.php:460
+msgid "Show on mobile"
+msgstr "Hiện trên điện thoại"
+
+#: includes/class-atdse-admin.php:464
+msgid "Falling duration"
+msgstr "Thời gian rơi"
+
+#: includes/class-atdse-admin.php:465
+msgid "seconds"
+msgstr "giây"
+
+#: includes/class-atdse-admin.php:465
+msgid "0 = fall continuously. Enter a number of seconds to let the effect finish and stop by itself."
+msgstr "0 = rơi liên tục. Nhập số giây để hiệu ứng rơi hết rồi tự dừng."
+
+#: includes/class-atdse-admin.php:471
+msgid "2. Decorations"
+msgstr "2. Ảnh trang trí"
+
+#: includes/class-atdse-admin.php:472
+msgid "Each position is switched on/off and gets its own image, independently. Images are only loaded when the position is used."
+msgstr "Mỗi vị trí bật/tắt và chọn ảnh riêng, không phụ thuộc nhau. Ảnh chỉ được tải khi vị trí đó được dùng."
+
+#: includes/class-atdse-admin.php:478
+msgid "Hide bottom corner images & footer banner when visitors reach the end of the page (so the footer is not covered)"
+msgstr "Ẩn ảnh góc dưới & banner chân trang khi khách cuộn tới cuối trang (không che footer)"
+
+#: includes/class-atdse-admin.php:483
+msgid "3. User experience"
+msgstr "3. Trải nghiệm người dùng"
+
+#: includes/class-atdse-admin.php:486
+msgid "On/off button for visitors"
+msgstr "Nút bật/tắt cho khách"
+
+#: includes/class-atdse-admin.php:490
+msgid "Button turns off"
+msgstr "Nút tắt áp dụng cho"
+
+#: includes/class-atdse-admin.php:493
+msgid "Falling effects + decorations"
+msgstr "Hiệu ứng rơi + ảnh trang trí"
+
+#: includes/class-atdse-admin.php:494
+msgid "Falling effects only (decorations always shown)"
+msgstr "Chỉ hiệu ứng rơi (ảnh trang trí luôn hiện)"
+
+#: includes/class-atdse-admin.php:499
+msgid "Button position"
+msgstr "Vị trí nút"
+
+#: includes/class-atdse-admin.php:505
+msgid "Distance from bottom"
+msgstr "Cách đáy"
+
+#: includes/class-atdse-admin.php:506
+msgid "Increase the offset if it overlaps call, WhatsApp or chat buttons…"
+msgstr "Tăng khoảng cách nếu trùng nút gọi điện, Zalo, chat…"
+
+#: includes/class-atdse-admin.php:510
+msgid "Respect “Reduce motion”"
+msgstr "Tôn trọng “Giảm chuyển động”"
+
+#: includes/class-atdse-admin.php:511
+msgid "Do not run falling effects for visitors who enabled “Reduce motion” or data saver."
+msgstr "Không chạy hiệu ứng rơi với khách bật “Reduce motion” hoặc tiết kiệm dữ liệu."
+
+#: includes/class-atdse-admin.php:514
+msgid "Hide duplicate effects"
+msgstr "Ẩn hiệu ứng trùng lặp"
+
+#: includes/class-atdse-admin.php:515
+msgid "Hide the snow/decorations of old 1.0.x snow plugins and hand-pasted “falling leaves” snippets (#ld1-effects-canvas) if they are still on the site."
+msgstr "Ẩn tuyết/trang trí của plugin tuyết bản cũ 1.0.x và đoạn code “lá rơi” dán tay (#ld1-effects-canvas) nếu còn sót trên site."
+
+#: includes/class-atdse-admin.php:518
+msgid "Z-index"
+msgstr "Z-index"
+
+#: includes/class-atdse-admin.php:519
+msgid "Lower it if the effects cover your theme popups/menus."
+msgstr "Hạ thấp nếu hiệu ứng đè lên popup/menu của theme."
+
+#: includes/class-atdse-admin.php:525
+msgid "4. Where & when to show"
+msgstr "4. Phạm vi & lịch hiển thị"
+
+#: includes/class-atdse-admin.php:528
+msgid "Display on"
+msgstr "Hiển thị ở"
+
+#: includes/class-atdse-admin.php:531
+msgid "Entire website"
+msgstr "Toàn bộ website"
+
+#: includes/class-atdse-admin.php:532
+msgid "Home page only"
+msgstr "Chỉ trang chủ"
+
+#: includes/class-atdse-admin.php:537
+msgid "Exclude pages/posts (IDs)"
+msgstr "Loại trừ trang/bài (ID)"
+
+#: includes/class-atdse-admin.php:540
+msgid "For example: checkout, cart, or ad landing pages."
+msgstr "Ví dụ: trang thanh toán, giỏ hàng, landing page chạy quảng cáo."
+
+#: includes/class-atdse-admin.php:544
+msgid "Seasonal schedule only"
+msgstr "Chỉ hiển thị theo mùa"
+
+#: includes/class-atdse-admin.php:548
+msgid "Date range (repeats every year)"
+msgstr "Khoảng ngày (lặp lại mỗi năm)"
+
+#: includes/class-atdse-admin.php:550
+msgid "From"
+msgstr "Từ"
+
+#: includes/class-atdse-admin.php:551
+msgid "to"
+msgstr "đến"
+
+#: includes/class-atdse-admin.php:552
+msgid "Uses the site time zone and supports ranges across New Year (e.g. 1/12 → 15/1). If you use a cache plugin, clear the cache on the start date."
+msgstr "Theo múi giờ của website, hỗ trợ qua năm mới (VD: 1/12 → 15/1). Dùng plugin cache thì nên xoá cache vào ngày bắt đầu."
+
+#: includes/class-atdse-admin.php:572
+msgid "Enjoying FestivaAT?"
+msgstr "Bạn thấy FestivaAT hữu ích?"
+
+#: includes/class-atdse-admin.php:573
+msgid "This plugin is free and always will be. If it brightens up your website, a small donation helps me keep improving it, add new effects and keep it compatible with every new WordPress version. Thank you!"
+msgstr "Plugin này miễn phí và sẽ luôn miễn phí. Nếu nó giúp website của bạn thêm rực rỡ, một khoản ủng hộ nhỏ sẽ giúp mình tiếp tục cải tiến, thêm hiệu ứng mới và cập nhật tương thích với mọi phiên bản WordPress. Cảm ơn bạn!"
+
+#: includes/class-atdse-admin.php:580
+msgid "Donate with PayPal"
+msgstr "Ủng hộ qua PayPal"
+
+#: includes/class-atdse-admin.php:580
+msgid "Cards & PayPal, worldwide"
+msgstr "Thẻ & PayPal, toàn cầu"
+
+#: includes/class-atdse-admin.php:584
+msgid "One-off or monthly support"
+msgstr "Ủng hộ một lần hoặc hằng tháng"
+
+#: includes/class-atdse-admin.php:588
+msgid "MoMo e-wallet (Vietnam)"
+msgstr "Ví điện tử MoMo (Việt Nam)"
+
+#: includes/class-atdse-admin.php:592
+msgid "MoMo QR code"
+msgstr "Mã QR MoMo"
+
+#: includes/class-atdse-admin.php:593
+msgid "Scan with the MoMo app"
+msgstr "Quét mã bằng app MoMo"

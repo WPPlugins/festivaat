@@ -1,0 +1,841 @@
+# Copyright (C) 2026 An Tran Digital
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: FestivaAT 1.5.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/festivaat\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-03T00:00:00+00:00\n"
+"X-Domain: festivaat\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+
+#. Plugin Name of the plugin
+#: festivaat.php
+msgid "FestivaAT – Festive & Weather Effects"
+msgstr ""
+
+#. Description of the plugin
+#: festivaat.php
+msgid "Lightweight seasonal effects for any website: falling snow, apricot & peach blossoms, autumn leaves, coins and lucky money, plus Christmas and Lunar New Year (Tết) decorations. Every effect and every position can be switched on or off independently."
+msgstr ""
+
+#. Author of the plugin
+#: festivaat.php
+msgid "An Tran Digital"
+msgstr ""
+
+#. Author URI of the plugin
+#: festivaat.php
+msgid "https://antrandigital.com/"
+msgstr ""
+
+#: festivaat.php:77
+msgid "Classic pine garland"
+msgstr ""
+
+#: festivaat.php:78
+msgid "Twinkling string lights"
+msgstr ""
+
+#: festivaat.php:79
+msgid "Pine wreath"
+msgstr ""
+
+#: festivaat.php:80
+msgid "Golden bells & bow"
+msgstr ""
+
+#: festivaat.php:81
+msgid "Apricot blossom branch (Tết)"
+msgstr ""
+
+#: festivaat.php:82
+msgid "Peach blossom branch (Tết)"
+msgstr ""
+
+#: festivaat.php:83
+msgid "Red lanterns"
+msgstr ""
+
+#: festivaat.php:86
+msgid "Classic snowy pine tree"
+msgstr ""
+
+#: festivaat.php:87
+msgid "Snowman"
+msgstr ""
+
+#: festivaat.php:88
+msgid "Christmas tree"
+msgstr ""
+
+#: festivaat.php:89
+msgid "Gift boxes"
+msgstr ""
+
+#: festivaat.php:90
+msgid "Lucky envelopes & apricot blossoms"
+msgstr ""
+
+#: festivaat.php:93
+msgid "Classic snowy hills"
+msgstr ""
+
+#: festivaat.php:94
+msgid "Soft snow layer"
+msgstr ""
+
+#: festivaat.php:95
+msgid "String lights strip"
+msgstr ""
+
+#: festivaat.php:96
+msgid "Pine garland & baubles"
+msgstr ""
+
+#: festivaat.php:97
+msgid "Apricot & peach blossom strip (Tết)"
+msgstr ""
+
+#: festivaat.php:358
+msgid "(classic)"
+msgstr ""
+
+#: festivaat.php:359
+msgid "(snowflake)"
+msgstr ""
+
+#: festivaat.php:360
+msgid "(thin snowflake)"
+msgstr ""
+
+#: festivaat.php:361
+msgid "(dot)"
+msgstr ""
+
+#: festivaat.php:553
+msgid "Turn effects off"
+msgstr ""
+
+#: festivaat.php:554
+msgid "Turn effects on"
+msgstr ""
+
+#: festivaat.php:582
+msgid "Effects check — FestivaAT"
+msgstr ""
+
+#: festivaat.php:583
+msgid "none"
+msgstr ""
+
+#: festivaat.php:584
+msgid "(hidden)"
+msgstr ""
+
+#: festivaat.php:585
+msgid "— full-screen canvas"
+msgstr ""
+
+#: festivaat.php:586
+msgid "hand-pasted <script>:"
+msgstr ""
+
+#: festivaat.php:587
+msgid "unknown (old version)"
+msgstr ""
+
+#: festivaat.php:588
+msgid "not running"
+msgstr ""
+
+#. translators:1: JS file version, 2: version found in the page HTML
+#: festivaat.php:590
+#, php-format
+msgid "⚠ The JS file (%1$s) differs from the version in the HTML (%2$s) → the page or the JS is cached. Please clear the cache."
+msgstr ""
+
+#. translators:%s: date and time the settings were saved
+#: festivaat.php:592
+#, php-format
+msgid "⚠ The settings IN THIS PAGE include Snow (saved at %s). If you picked another effect and saved AFTER this time → the page is cached (cache plugin / hosting / Cloudflare). Please clear the cache."
+msgstr ""
+
+#. translators:%s: date and time the settings were saved
+#: festivaat.php:593
+msgid "⚠ This plugin does NOT draw snow on this page. The extra effect comes from another source (listed below) — disable that plugin/snippet, or turn on “Hide duplicate effects”."
+msgstr ""
+
+#: festivaat.php:594
+msgid "✔ This plugin does not draw snow on this page and no other effect was found."
+msgstr ""
+
+#: festivaat.php:595
+msgid "Plugin version (HTML / JS)"
+msgstr ""
+
+#: festivaat.php:596
+msgid "Settings saved at"
+msgstr ""
+
+#: festivaat.php:597
+msgid "Effects in settings"
+msgstr ""
+
+#: festivaat.php:598
+msgid "Actually running"
+msgstr ""
+
+#: festivaat.php:599
+msgid "OTHER effects on page"
+msgstr ""
+
+#: festivaat.php:600
+msgid "snow"
+msgstr ""
+
+#: festivaat.php:601
+msgid "realistic"
+msgstr ""
+
+#: festivaat.php:602
+msgid "classic"
+msgstr ""
+
+#: festivaat.php:603
+msgid "Close"
+msgstr ""
+
+#: festivaat.php:628
+msgid "Snow"
+msgstr ""
+
+#: festivaat.php:629
+msgid "Apricot & peach blossoms"
+msgstr ""
+
+#: festivaat.php:630
+msgid "Autumn leaves"
+msgstr ""
+
+#: festivaat.php:631
+msgid "Money, coins, lucky envelopes"
+msgstr ""
+
+#. translators:%s: effect names
+#: festivaat.php:648
+#, php-format
+msgid "Effects: %s"
+msgstr ""
+
+#. translators:%s: effect names
+#: festivaat.php:649
+msgid "Falling effects: off"
+msgstr ""
+
+#. translators:%s: cache plugin names
+#: festivaat.php:725
+#, php-format
+msgid "Page cache cleared automatically for: %s — visitors will see the new effects right away."
+msgstr ""
+
+#. translators:%s: cache plugin names
+#: festivaat.php:726
+msgid "If your site uses a server/CDN cache (Cloudflare, hosting cache…), clear it so visitors see the new settings."
+msgstr ""
+
+#: includes/class-atdse-admin.php:37 includes/class-atdse-admin.php:38 includes/class-atdse-admin.php:292
+msgid "FestivaAT"
+msgstr ""
+
+#: includes/class-atdse-admin.php:47
+msgid "Settings"
+msgstr ""
+
+#: includes/class-atdse-admin.php:54
+msgid "Donate via PayPal"
+msgstr ""
+
+#: includes/class-atdse-admin.php:55 includes/class-atdse-admin.php:584
+msgid "Buy me a coffee"
+msgstr ""
+
+#: includes/class-atdse-admin.php:56 includes/class-atdse-admin.php:588
+msgid "Donate via MoMo"
+msgstr ""
+
+#: includes/class-atdse-admin.php:73
+msgid "Choose a decoration image"
+msgstr ""
+
+#: includes/class-atdse-admin.php:74
+msgid "Use this image"
+msgstr ""
+
+#: includes/class-atdse-admin.php:75
+msgid "Theme preset applied. Remember to click “Save Changes”."
+msgstr ""
+
+#: includes/class-atdse-admin.php:77
+msgid "Off"
+msgstr ""
+
+#: includes/class-atdse-admin.php:78
+msgid "On"
+msgstr ""
+
+#. translators:%s: effect names, e.g. "Snow + Autumn leaves"
+#: includes/class-atdse-admin.php:81
+#, php-format
+msgid "Active: %s"
+msgstr ""
+
+#. translators:%s: effect names, e.g. "Snow + Autumn leaves"
+#: includes/class-atdse-admin.php:82
+msgid "Falling effects: OFF (decorations only)"
+msgstr ""
+
+#. translators:1: effects summary, 2: number of active decoration positions
+#: includes/class-atdse-admin.php:84
+#, php-format
+msgid "Will save → %1$s · Decorations: %2$s/5 positions on."
+msgstr ""
+
+#: includes/class-atdse-admin.php:102
+msgid "Yes"
+msgstr ""
+
+#: includes/class-atdse-admin.php:104
+msgid "No"
+msgstr ""
+
+#. translators:%d: month number
+#: includes/class-atdse-admin.php:129
+#, php-format
+msgid "Month %d"
+msgstr ""
+
+#: includes/class-atdse-admin.php:138
+msgid "🎄 Classic Christmas"
+msgstr ""
+
+#: includes/class-atdse-admin.php:142
+msgid "✨ Sparkling Christmas"
+msgstr ""
+
+#: includes/class-atdse-admin.php:146
+msgid "🔔 Cozy Christmas"
+msgstr ""
+
+#: includes/class-atdse-admin.php:150
+msgid "🧧 Lunar New Year (Tết)"
+msgstr ""
+
+#: includes/class-atdse-admin.php:154
+msgid "🍂 Autumn"
+msgstr ""
+
+#: includes/class-atdse-admin.php:158
+msgid "💰 Fortune / Grand opening"
+msgstr ""
+
+#: includes/class-atdse-admin.php:162
+msgid "✕ Remove all decorations"
+msgstr ""
+
+#: includes/class-atdse-admin.php:170
+msgid "Top left corner"
+msgstr ""
+
+#: includes/class-atdse-admin.php:171
+msgid "Top right corner"
+msgstr ""
+
+#: includes/class-atdse-admin.php:172 includes/class-atdse-admin.php:502
+msgid "Bottom left corner"
+msgstr ""
+
+#: includes/class-atdse-admin.php:173 includes/class-atdse-admin.php:503
+msgid "Bottom right corner"
+msgstr ""
+
+#: includes/class-atdse-admin.php:174
+msgid "Footer banner (full screen width)"
+msgstr ""
+
+#: includes/class-atdse-admin.php:191
+msgid "None"
+msgstr ""
+
+#: includes/class-atdse-admin.php:207
+msgid "Your image"
+msgstr ""
+
+#: includes/class-atdse-admin.php:213
+msgid "Choose from Media Library"
+msgstr ""
+
+#: includes/class-atdse-admin.php:214
+msgid "Use a PNG/WebP/SVG with a transparent background, under 100KB."
+msgstr ""
+
+#: includes/class-atdse-admin.php:218
+msgid "Size & position"
+msgstr ""
+
+#: includes/class-atdse-admin.php:221
+msgid "Height"
+msgstr ""
+
+#: includes/class-atdse-admin.php:222
+msgid "Move up/down"
+msgstr ""
+
+#: includes/class-atdse-admin.php:223
+msgid "Display mode"
+msgstr ""
+
+#: includes/class-atdse-admin.php:225
+msgid "Repeat horizontally"
+msgstr ""
+
+#: includes/class-atdse-admin.php:226
+msgid "Stretch to full width"
+msgstr ""
+
+#: includes/class-atdse-admin.php:230
+msgid "Width"
+msgstr ""
+
+#: includes/class-atdse-admin.php:231
+msgid "Offset from right"
+msgstr ""
+
+#: includes/class-atdse-admin.php:231
+msgid "Offset from left"
+msgstr ""
+
+#: includes/class-atdse-admin.php:232
+msgid "Offset from top"
+msgstr ""
+
+#: includes/class-atdse-admin.php:232
+msgid "Offset from bottom"
+msgstr ""
+
+#: includes/class-atdse-admin.php:233
+msgid "Flip horizontally"
+msgstr ""
+
+#: includes/class-atdse-admin.php:236
+msgid "Show on"
+msgstr ""
+
+#: includes/class-atdse-admin.php:238
+msgid "Desktop only (≥ 992px)"
+msgstr ""
+
+#: includes/class-atdse-admin.php:239
+#, php-format
+msgid "All devices (60% size on phones)"
+msgstr ""
+
+#: includes/class-atdse-admin.php:243
+msgid "Size 0 = use the image default size."
+msgstr ""
+
+#: includes/class-atdse-admin.php:253
+msgid "The previous “Snow Falling” plugin is still active. FestivaAT replaces it and already reuses its settings — please deactivate and delete “Snow Falling”."
+msgstr ""
+
+#. translators:%s: plugin file
+#: includes/class-atdse-admin.php:264
+#, php-format
+msgid "An OLD snow plugin (1.0.x) is still active: %s — it always shows snow and cannot be turned off. Please deactivate and delete it."
+msgstr ""
+
+#. translators:%s: plugin file
+#: includes/class-atdse-admin.php:272
+#, php-format
+msgid "Another effects plugin is active: %s"
+msgstr ""
+
+#. translators:%s: author name with link
+#: includes/class-atdse-admin.php:299
+#, php-format
+msgid "by %s"
+msgstr ""
+
+#: includes/class-atdse-admin.php:303
+msgid "Support this plugin"
+msgstr ""
+
+#: includes/class-atdse-admin.php:312
+msgid "Preview on website ↗"
+msgstr ""
+
+#: includes/class-atdse-admin.php:313
+msgid "Check home page (#snow-debug) ↗"
+msgstr ""
+
+#: includes/class-atdse-admin.php:314
+msgid "Save before previewing. Open “Check” in a private window to see exactly what visitors see (with cache)."
+msgstr ""
+
+#. translators:%s: date time
+#: includes/class-atdse-admin.php:320
+#, php-format
+msgid "Last saved: %s. The check panel on your site must show this exact time — if it shows an older time, the page is cached."
+msgstr ""
+
+#: includes/class-atdse-admin.php:326
+msgid "Quick theme presets"
+msgstr ""
+
+#: includes/class-atdse-admin.php:327
+msgid "Click a preset to pre-fill every position, then fine-tune each position as you like."
+msgstr ""
+
+#: includes/class-atdse-admin.php:340
+msgid "1. Falling effects"
+msgstr ""
+
+#: includes/class-atdse-admin.php:343
+msgid "Effects"
+msgstr ""
+
+#: includes/class-atdse-admin.php:343
+msgid "Pick one or more"
+msgstr ""
+
+#: includes/class-atdse-admin.php:347
+msgid "Combine several effects at once"
+msgstr ""
+
+#: includes/class-atdse-admin.php:349
+msgid "(off: only the effect you click will run)"
+msgstr ""
+
+#: includes/class-atdse-admin.php:353
+msgid "Falling snow"
+msgstr ""
+
+#: includes/class-atdse-admin.php:354
+msgid "Falling blossoms"
+msgstr ""
+
+#: includes/class-atdse-admin.php:355
+msgid "Falling autumn leaves"
+msgstr ""
+
+#: includes/class-atdse-admin.php:356
+msgid "Coins, money, lucky envelopes"
+msgstr ""
+
+#: includes/class-atdse-admin.php:367
+msgid "Click the selected effect again to turn falling effects off completely (decorations only). When combining, the total amount is split evenly between effects."
+msgstr ""
+
+#: includes/class-atdse-admin.php:371
+msgid "Snow style"
+msgstr ""
+
+#: includes/class-atdse-admin.php:373
+msgid "Classic (characters)"
+msgstr ""
+
+#: includes/class-atdse-admin.php:374
+msgid "Realistic (soft flakes + crystals)"
+msgstr ""
+
+#: includes/class-atdse-admin.php:378
+msgid "Snow color"
+msgstr ""
+
+#: includes/class-atdse-admin.php:382
+msgid "Dark mode while snowing"
+msgstr ""
+
+#: includes/class-atdse-admin.php:385
+msgid "Off — keep the site as it is"
+msgstr ""
+
+#: includes/class-atdse-admin.php:386
+msgid "Night overlay (recommended, safe with any theme)"
+msgstr ""
+
+#: includes/class-atdse-admin.php:387
+msgid "Switch the whole site to dark (invert colors)"
+msgstr ""
+
+#: includes/class-atdse-admin.php:390
+msgid "Darkness"
+msgstr ""
+
+#: includes/class-atdse-admin.php:391
+msgid "Color"
+msgstr ""
+
+#: includes/class-atdse-admin.php:393
+msgid "Makes white snow stand out on light websites. Only applied while snow is actually falling: when visitors turn it off, the snow ends after “Falling duration”, or Snow is not selected → the site returns to normal. Sites that already have a dark background are skipped."
+msgstr ""
+
+#: includes/class-atdse-admin.php:394
+msgid "Invert: text, backgrounds and menus turn dark; images, videos and logos keep their original colors. Some background images set by theme CSS may get inverted — preview first."
+msgstr ""
+
+#: includes/class-atdse-admin.php:398
+msgid "Character"
+msgstr ""
+
+#: includes/class-atdse-admin.php:405
+msgid "Font size"
+msgstr ""
+
+#: includes/class-atdse-admin.php:409
+msgid "Blossom type"
+msgstr ""
+
+#: includes/class-atdse-admin.php:412
+msgid "Yellow apricot + pink peach"
+msgstr ""
+
+#: includes/class-atdse-admin.php:413
+msgid "Yellow apricot only"
+msgstr ""
+
+#: includes/class-atdse-admin.php:414
+msgid "Pink peach only"
+msgstr ""
+
+#: includes/class-atdse-admin.php:419
+msgid "Leaf type"
+msgstr ""
+
+#: includes/class-atdse-admin.php:422
+msgid "Maple + oval leaves"
+msgstr ""
+
+#: includes/class-atdse-admin.php:423
+msgid "Maple leaves only"
+msgstr ""
+
+#: includes/class-atdse-admin.php:424
+msgid "Oval leaves only"
+msgstr ""
+
+#: includes/class-atdse-admin.php:429
+msgid "Money type"
+msgstr ""
+
+#: includes/class-atdse-admin.php:432
+msgid "Coins + banknotes"
+msgstr ""
+
+#: includes/class-atdse-admin.php:433
+msgid "Gold coins only"
+msgstr ""
+
+#: includes/class-atdse-admin.php:434
+msgid "Banknotes only"
+msgstr ""
+
+#: includes/class-atdse-admin.php:435
+msgid "Lucky envelopes + coins (Tết)"
+msgstr ""
+
+#: includes/class-atdse-admin.php:440
+msgid "Amount"
+msgstr ""
+
+#: includes/class-atdse-admin.php:442
+msgid "Desktop"
+msgstr ""
+
+#: includes/class-atdse-admin.php:443
+msgid "Mobile"
+msgstr ""
+
+#: includes/class-atdse-admin.php:444
+#, php-format
+msgid "Total number of falling items on screen. Reduced by 40% on low-end devices. Suggested: snow 60–150 / 20–50; blossoms, leaves, money 30–60 / 15–25 (desktop / mobile)."
+msgstr ""
+
+#: includes/class-atdse-admin.php:448
+msgid "Falling speed"
+msgstr ""
+
+#: includes/class-atdse-admin.php:452
+msgid "Wind"
+msgstr ""
+
+#: includes/class-atdse-admin.php:453
+msgid "Negative: blows left, positive: blows right, 0: gentle sway."
+msgstr ""
+
+#: includes/class-atdse-admin.php:456
+msgid "Mouse interaction"
+msgstr ""
+
+#: includes/class-atdse-admin.php:460
+msgid "Show on mobile"
+msgstr ""
+
+#: includes/class-atdse-admin.php:464
+msgid "Falling duration"
+msgstr ""
+
+#: includes/class-atdse-admin.php:465
+msgid "seconds"
+msgstr ""
+
+#: includes/class-atdse-admin.php:465
+msgid "0 = fall continuously. Enter a number of seconds to let the effect finish and stop by itself."
+msgstr ""
+
+#: includes/class-atdse-admin.php:471
+msgid "2. Decorations"
+msgstr ""
+
+#: includes/class-atdse-admin.php:472
+msgid "Each position is switched on/off and gets its own image, independently. Images are only loaded when the position is used."
+msgstr ""
+
+#: includes/class-atdse-admin.php:478
+msgid "Hide bottom corner images & footer banner when visitors reach the end of the page (so the footer is not covered)"
+msgstr ""
+
+#: includes/class-atdse-admin.php:483
+msgid "3. User experience"
+msgstr ""
+
+#: includes/class-atdse-admin.php:486
+msgid "On/off button for visitors"
+msgstr ""
+
+#: includes/class-atdse-admin.php:490
+msgid "Button turns off"
+msgstr ""
+
+#: includes/class-atdse-admin.php:493
+msgid "Falling effects + decorations"
+msgstr ""
+
+#: includes/class-atdse-admin.php:494
+msgid "Falling effects only (decorations always shown)"
+msgstr ""
+
+#: includes/class-atdse-admin.php:499
+msgid "Button position"
+msgstr ""
+
+#: includes/class-atdse-admin.php:505
+msgid "Distance from bottom"
+msgstr ""
+
+#: includes/class-atdse-admin.php:506
+msgid "Increase the offset if it overlaps call, WhatsApp or chat buttons…"
+msgstr ""
+
+#: includes/class-atdse-admin.php:510
+msgid "Respect “Reduce motion”"
+msgstr ""
+
+#: includes/class-atdse-admin.php:511
+msgid "Do not run falling effects for visitors who enabled “Reduce motion” or data saver."
+msgstr ""
+
+#: includes/class-atdse-admin.php:514
+msgid "Hide duplicate effects"
+msgstr ""
+
+#: includes/class-atdse-admin.php:515
+msgid "Hide the snow/decorations of old 1.0.x snow plugins and hand-pasted “falling leaves” snippets (#ld1-effects-canvas) if they are still on the site."
+msgstr ""
+
+#: includes/class-atdse-admin.php:518
+msgid "Z-index"
+msgstr ""
+
+#: includes/class-atdse-admin.php:519
+msgid "Lower it if the effects cover your theme popups/menus."
+msgstr ""
+
+#: includes/class-atdse-admin.php:525
+msgid "4. Where & when to show"
+msgstr ""
+
+#: includes/class-atdse-admin.php:528
+msgid "Display on"
+msgstr ""
+
+#: includes/class-atdse-admin.php:531
+msgid "Entire website"
+msgstr ""
+
+#: includes/class-atdse-admin.php:532
+msgid "Home page only"
+msgstr ""
+
+#: includes/class-atdse-admin.php:537
+msgid "Exclude pages/posts (IDs)"
+msgstr ""
+
+#: includes/class-atdse-admin.php:540
+msgid "For example: checkout, cart, or ad landing pages."
+msgstr ""
+
+#: includes/class-atdse-admin.php:544
+msgid "Seasonal schedule only"
+msgstr ""
+
+#: includes/class-atdse-admin.php:548
+msgid "Date range (repeats every year)"
+msgstr ""
+
+#: includes/class-atdse-admin.php:550
+msgid "From"
+msgstr ""
+
+#: includes/class-atdse-admin.php:551
+msgid "to"
+msgstr ""
+
+#: includes/class-atdse-admin.php:552
+msgid "Uses the site time zone and supports ranges across New Year (e.g. 1/12 → 15/1). If you use a cache plugin, clear the cache on the start date."
+msgstr ""
+
+#: includes/class-atdse-admin.php:572
+msgid "Enjoying FestivaAT?"
+msgstr ""
+
+#: includes/class-atdse-admin.php:573
+msgid "This plugin is free and always will be. If it brightens up your website, a small donation helps me keep improving it, add new effects and keep it compatible with every new WordPress version. Thank you!"
+msgstr ""
+
+#: includes/class-atdse-admin.php:580
+msgid "Donate with PayPal"
+msgstr ""
+
+#: includes/class-atdse-admin.php:580
+msgid "Cards & PayPal, worldwide"
+msgstr ""
+
+#: includes/class-atdse-admin.php:584
+msgid "One-off or monthly support"
+msgstr ""
+
+#: includes/class-atdse-admin.php:588
+msgid "MoMo e-wallet (Vietnam)"
+msgstr ""
+
+#: includes/class-atdse-admin.php:592
+msgid "MoMo QR code"
+msgstr ""
+
+#: includes/class-atdse-admin.php:593
+msgid "Scan with the MoMo app"
+msgstr ""
